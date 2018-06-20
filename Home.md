@@ -4,7 +4,7 @@ Kitura on Kubernetes
 
 # Short Description
 
-Build a Full-Stack Swift with a native iOS app and Kitura on Kubernetes
+Develop a Full-Stack Swift application with a native iOS app and Kitura on Kubernetes
 
 # Offering Type
 
